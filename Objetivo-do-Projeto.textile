@@ -1,0 +1,2 @@
+Atualmente, é visível a crescente da chamada "indústria do casamento" e os inúmeros serviços que são oferecidos à quem a procura. Por esse motivo, nosso projeto é criar uma aplicação que permita aos casais escolherem e contratarem os fotógrafos para seu casamento que melhor se adequem às suas necessidades.
+Nesta aplicação deverá ser possível a busca pelo serviço, a contratação e o tratamento de algum erro/ problema na contratação.
