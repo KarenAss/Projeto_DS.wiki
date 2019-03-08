@@ -1,0 +1,1 @@
+As principais funcionalidades do sistema serão: Permitir a busca e escolha do fotógrafo, a solicitação de um orçamento, bem como toda a negociação do serviço (como disponibilidade do fotógrafo, por exemplo). O sistema também deverá permitir a concretização da contratação, a realização do pagamento, emissão de nota fiscal e avaliação do serviço.
