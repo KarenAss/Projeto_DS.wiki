@@ -10,7 +10,7 @@
 | RN7 | O orçamento só poderá ser realizado e avaliado por um fotógrafo que possua conta ativa no sistema. |
 | RN8 | O orçamento calculado só será válido por um período de até 15 dias úteis após ser entregue ao cliente. |
 
-<br><br><br>
+<br><br>
 
 **Caso de Uso Criar Conta – Visão Cliente**
 
@@ -24,7 +24,7 @@
 | Pontos de Extensão: |  Não há |
 
 
-<br><br><br>
+<br><br>
 **Fluxo Principal:**
 
 
@@ -46,7 +46,7 @@
 1. Sistema atualiza status do cadastro para &quot;completo&quot;
  |
 
-<br><br><br>
+<br><br>
 
 **Fluxos Alternativos:**
 
