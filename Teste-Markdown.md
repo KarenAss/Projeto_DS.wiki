@@ -32,10 +32,7 @@
 | Ações do Ator | Ações do Sistema |
 | --- | --- |
 | 1. Cliente informa seu e-mail e solicita afiliação | 2. Sistema busca por e-mail por cadastro anterior<br>3. Sistema exibe formulário de cadastro (nome, data de nascimento, senha, confirmar senha) |
-| 4. Cliente preenche formulário e submete |
-1. Sistema valida e armazena os dados
-2. Sistema exibe termos e condições de uso
- |
+| 4. Cliente preenche formulário e submete | 5. Sistema valida e armazena os dados<br>6. Sistema exibe termos e condições de uso |
 |
 1. Cliente aceita os termos
  |
