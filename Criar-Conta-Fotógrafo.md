@@ -1,1 +1,0 @@
-[Criar Conta Fotógrafo - Ana](https://github.com/KarenAss/Projeto_DS/blob/master/DiagramaDeSequ%C3%AAncia.png)
